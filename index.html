@@ -1,44 +1,433 @@
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
-		<title>reveal.js</title>
+	<title>Quali IT • Apresentação</title>
 
-		<link rel="stylesheet" href="dist/reset.css">
-		<link rel="stylesheet" href="dist/reveal.css">
-		<link rel="stylesheet" href="dist/theme/black.css">
+	<link rel="stylesheet" href="dist/reset.css">
+	<link rel="stylesheet" href="dist/reveal.css">
+	<link rel="stylesheet" href="dist/theme/black.css">
+	<link rel="stylesheet" href="plugin/highlight/monokai.css">
+	<link rel="stylesheet" href="custom.css">
+</head>
 
-		<!-- Theme used for syntax highlighted code -->
-		<link rel="stylesheet" href="plugin/highlight/monokai.css">
-	</head>
-	<body>
-		<div class="reveal">
-			<div class="slides">
-				<section>Slide 1</section>
-				<section data-visibility="hidden">Slide X</section>
-				<section>Slide 2</section>
-			</div>
+<body>
+	<div class="reveal">
+		<div class="slides">
+
+			<section class="slide-capa">
+				<h1>Quali IT</h1>
+				<h3>Rumo ao próximo nível</h3>
+				<h4>2026</h4>
+			</section>
+
+			<section class="slide-metric slide-projetos">
+				<div class="slide-inner">
+					<header class="slide-header">
+						<h2>Projetos</h2>
+						<p>Visão geral de volume, atrasos e estouros em relação às metas (jan/2026).</p>
+					</header>
+
+					<div class="cards-row cards-row-projetos">
+						<div class="metric-card">
+							<span class="card-label">Total de projetos abertos</span>
+							<span class="card-value">147</span>
+							<span class="card-source">Feature, State ≠ Closed</span>
+						</div>
+						<div class="metric-card">
+							<span class="card-label">Projetos iniciados em Janeiro</span>
+							<span class="card-value" data-card="projetos-iniciados">NN</span>
+							<span class="card-source">Feature, Created ≥ 01/01/2026</span>
+						</div>
+						<div class="metric-card">
+							<span class="card-label"><span style="white-space:nowrap">Projetos finalizados</span><br>em Janeiro</span>
+							<span class="card-value" data-card="projetos-finalizados">NN</span>
+							<span class="card-source">Feature, Target ≤ 31/01/2026, State Closed</span>
+						</div>
+						<div class="metric-card metric-card-ok">
+							<span class="card-label">Encerrados dentro do prazo</span>
+							<span class="card-value" data-card="encerrados-prazo">NN</span>
+							<span class="card-source">Feature, State Closed, Target &lt; hoje</span>
+						</div>
+						<div class="metric-card metric-card-warning">
+							<span class="card-label">Atrasados em aberto</span>
+							<span class="card-value">71</span>
+							<span class="card-source">Feature, State ≠ Closed, Target ≤ hoje</span>
+						</div>
+						<div class="metric-card metric-card-danger">
+							<span class="card-label">Estourados em aberto</span>
+							<span class="card-value" data-card="estourados-aberto">NN</span>
+							<span class="card-source">Feature, Statushoras = estourado, Created ≥ 01/01/2026</span>
+						</div>
+					</div>
+
+					<div class="bullets-row">
+						<div class="bullet-chart">
+							<div class="bullet-header">
+								<span class="bullet-title">% projetos não atrasados</span>
+								<span class="bullet-meta">Meta 80%</span>
+							</div>
+							<div class="bullet-track">
+								<div class="bullet-fill bullet-fill-ok" style="width: 52%;"></div>
+								<div class="bullet-target" style="left: 80%;"></div>
+							</div>
+							<div class="bullet-footer">
+								<span class="bullet-current">Atual: 52%</span>
+								<span class="bullet-comment">Fechadas no prazo / Total fechadas (jan)</span>
+							</div>
+						</div>
+
+						<div class="bullet-chart">
+							<div class="bullet-header">
+								<span class="bullet-title">% projetos não estourados</span>
+								<span class="bullet-meta">Meta 90%</span>
+							</div>
+							<div class="bullet-track">
+								<div class="bullet-fill bullet-fill-ok" style="width: 80%;"></div>
+								<div class="bullet-target" style="left: 90%;"></div>
+							</div>
+							<div class="bullet-footer">
+								<span class="bullet-current">Atual: 80%</span>
+								<span class="bullet-comment">Fechadas não estouradas / Total fechadas (jan)</span>
+							</div>
+						</div>
+					</div>
+
+					<footer class="slide-footer">
+						<small>Dados: Azure DevOps – Work Item Type Feature, jan/2026.</small>
+					</footer>
+				</div>
+			</section>
+
+			<section class="slide-metric slide-bugs">
+				<div class="slide-inner">
+					<header class="slide-header">
+						<h2>Bugs e Tasks</h2>
+						<p>Volume de bugs e tasks em janeiro/2026 e taxa de conclusão.</p>
+					</header>
+
+					<div class="cards-row cards-row-bugs">
+						<div class="metric-card">
+							<span class="card-label">Bugs no mês (jan)</span>
+							<span class="card-value">48</span>
+							<span class="card-source">Bug, Created ≥ 01/01/2026</span>
+						</div>
+						<div class="metric-card">
+							<span class="card-label">Tasks fechadas (jan)</span>
+							<span class="card-value">159</span>
+							<span class="card-source">Task, Created ≥ 01/01/2026, State Closed</span>
+						</div>
+						<div class="metric-card">
+							<span class="card-label">Tasks abertas no mês (jan)</span>
+							<span class="card-value">494</span>
+							<span class="card-source">Task, Created ≥ 01/01/2026</span>
+						</div>
+						<div class="metric-card metric-card-ok">
+							<span class="card-label">Taxa de conclusão de tarefas</span>
+							<span class="card-value">32%</span>
+							<span class="card-source">Fechadas / Total tasks jan</span>
+						</div>
+					</div>
+
+					<div class="ranking-block ranking-block-wide">
+						<h3>Ranking por motivo de bug (BugMotivoDoErro – jan/2026)</h3>
+						<ol class="ranking-list ranking-motivo">
+							<li><span class="name">—</span><span class="value">—</span></li>
+						</ol>
+					</div>
+
+					<footer class="slide-footer">
+						<small>Dados: Azure DevOps – Bugs e Tasks, jan/2026.</small>
+					</footer>
+				</div>
+			</section>
+
+			<section class="slide-metric slide-dev-ano">
+				<div class="slide-inner">
+					<header class="slide-header">
+						<h2>Melhor Desenvolvedor do Ano &lt;3</h2>
+						<p>Ranking por horas vendidas em tasks concluídas e menor número de bugs.</p>
+					</header>
+
+					<div class="ranking-table">
+						<div class="ranking-row ranking-header">
+							<span class="col-pos">#</span>
+							<span class="col-name">Desenvolvedor</span>
+							<span class="col-hours">Total de tasks fechadas</span>
+							<span class="col-bugs">Bugs</span>
+						</div>
+						<div class="ranking-row ranking-highlight">
+							<span class="col-pos">1º</span>
+							<span class="col-name">Jeferson Boso</span>
+							<span class="col-hours">21</span>
+							<span class="col-bugs">3</span>
+						</div>
+						<div class="ranking-row">
+							<span class="col-pos">2º</span>
+							<span class="col-name">Flavio Kussunoki</span>
+							<span class="col-hours">18</span>
+							<span class="col-bugs">3</span>
+						</div>
+						<div class="ranking-row">
+							<span class="col-pos">3º</span>
+							<span class="col-name">Hendri Rodrigues</span>
+							<span class="col-hours">17</span>
+							<span class="col-bugs">4</span>
+						</div>
+					</div>
+
+					<footer class="slide-footer">
+						<small>Top 3 – Tasks fechadas e bugs (jan/2026).</small>
+					</footer>
+				</div>
+			</section>
+
 		</div>
+	</div>
 
-		<script src="dist/reveal.js"></script>
-		<script src="plugin/notes/notes.js"></script>
-		<script src="plugin/markdown/markdown.js"></script>
-		<script src="plugin/highlight/highlight.js"></script>
-		<script>
-			// More info about initialization & config:
-			// - https://revealjs.com/initialization/
-			// - https://revealjs.com/config/
-			Reveal.initialize({
-				hash: true,
-				showHiddenSlides: true,
+	<script src="dist/reveal.js"></script>
+	<script src="plugin/notes/notes.js"></script>
+	<script src="plugin/markdown/markdown.js"></script>
+	<script src="plugin/highlight/highlight.js"></script>
+	<script>
+		Reveal.initialize({
+			hash: true,
+			slideNumber: 'c/t',
+			width: 1280,
+			height: 720,
+			margin: 0.04,
+			plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+		});
+	</script>
+	<script>
+		// Configuração Azure DevOps
+		const organization = "qualiit";
+		const project = "Quali IT - Inovação e Tecnologia";
+		const projectEnc = encodeURIComponent(project);
+		const pat = "86NHDAgVbiIHdSJn5hFzbLesAVPLvl2Z067VdNxnAi22grJyJ2zJJQQJ99CBACAAAAAV6wmwAAASAZDO1kdf";
+		const auth = "Basic " + btoa(":" + pat);
+		const apiBase = `https://dev.azure.com/${organization}/${projectEnc}/_apis/wit`;
+		const apiVersion = "api-version=7.0";
+		const JAN_START = "2026-01-01";
+		const JAN_END = "2026-01-31";
+		const JAN_END_EXCLUSIVE = "2026-02-01"; // Created < este valor = apenas janeiro
 
-				slideNumber: 'c/t',
 
-				// Learn about plugins: https://revealjs.com/plugins/
-				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+		// Gerentes a excluir do ranking Melhor Desenvolvedor (Slide 4)
+		const EXCLUIR_DO_RANKING = [
+			"Jessica Barbosa", "Daniel Bragion", "Victor Alves", "Bianca Santana",
+			"Marcelo Severo", "Miguel Cardoso", "Heber Carmo", "Marcio Sacramoni",
+			"Bruno mulatinho", "Elisa Cibas"
+		].map(n => n.trim().toLowerCase());
+
+		// Nomes de campos (ajuste se seu processo usar outros)
+		const F = {
+			TargetDate: "Microsoft.VSTS.Scheduling.TargetDate",
+			TargetDateAlt: "System.TargetDate",
+			Statushoras: "Custom.Statushoras",
+			BugMotivoDoErro: "Custom.BugMotivoDoErro",
+			DesenvolvedorConsultor: "Custom.DesenvolvedorOuConsultor"
+		};
+
+		function isExcluidoDoRanking(nome) {
+			if (!nome || nome === "—") return true;
+			return EXCLUIR_DO_RANKING.some(e => nome.trim().toLowerCase() === e);
+		}
+
+		async function azureFetch(url, options = {}) {
+			const res = await fetch(url, {
+				...options,
+				headers: { Authorization: auth, "Content-Type": "application/json", ...options.headers }
 			});
-		</script>
-	</body>
+			if (!res.ok) throw new Error("Azure: " + res.status + " " + (await res.text()));
+			return res.json();
+		}
+
+		async function runWiql(wiql, top) {
+			const topParam = (top != null ? "&$top=" + Math.min(Number(top) || 10000, 20000) : "");
+			const url = `${apiBase}/wiql?${apiVersion}${topParam}`;
+			const result = await azureFetch(url, { method: "POST", body: JSON.stringify({ query: wiql }) });
+			const workItems = result.workItems || [];
+			return { workItems, total: workItems.length };
+		}
+
+		// Obtém o WiQL de uma query salva pelo ID (para usar a mesma query do Azure).
+		async function getSavedQueryWiql(queryId) {
+			if (!queryId) return null;
+			const url = `${apiBase}/queries/${queryId}?$expand=wiql&${apiVersion}`;
+			try {
+				const q = await azureFetch(url);
+				return (q && q.wiql) ? q.wiql : null;
+			} catch (e) {
+				console.warn("Query salva não encontrada (salve a query no Azure e use o ID da URL):", e);
+				return null;
+			}
+		}
+
+		async function getWorkItemDetailsBatch(ids) {
+			const all = [];
+			for (let i = 0; i < ids.length; i += 200) {
+				const chunk = ids.slice(i, i + 200);
+				const url = `${apiBase}/workitems?ids=${chunk.join(",")}&$expand=all&${apiVersion}`;
+				const result = await azureFetch(url);
+				if (result.value) all.push(...result.value);
+			}
+			return all;
+		}
+
+		function getField(fields, ...keys) {
+			for (const k of keys) {
+				if (fields[k] == null) continue;
+				if (typeof fields[k] === "object" && fields[k].displayName != null) return fields[k].displayName;
+				return String(fields[k]);
+			}
+			return null;
+		}
+
+		function setCardByDataAttr(sectionClass, dataCard, value) {
+			const section = document.querySelector("section." + sectionClass);
+			if (!section) return;
+			const el = section.querySelector(".card-value[data-card='" + dataCard + "']");
+			if (el) el.textContent = value;
+		}
+
+		function setBulletPercent(sectionClass, bulletIndex, percent, label) {
+			const section = document.querySelector("section." + sectionClass);
+			if (!section) return;
+			const bullets = section.querySelectorAll(".bullet-chart");
+			const b = bullets[bulletIndex];
+			if (!b) return;
+			const fill = b.querySelector(".bullet-fill");
+			const current = b.querySelector(".bullet-current");
+			const comment = b.querySelector(".bullet-comment");
+			const pct = Math.min(100, Math.max(0, Number(percent) || 0));
+			if (fill) fill.style.width = pct + "%";
+			if (current) current.textContent = "Atual: " + (Math.round(pct * 10) / 10) + "%";
+			if (comment) comment.textContent = label || "";
+		}
+
+		function setRankingListBySelector(selector, items) {
+			const list = document.querySelector(selector);
+			if (!list) return;
+			list.innerHTML = items.slice(0, 15).map((item) =>
+				`<li><span class="name">${escapeHtml(item.name)}</span><span class="value">${escapeHtml(String(item.value))}</span></li>`
+			).join("");
+		}
+
+		function setRankingTable(sectionClass, rows) {
+			const section = document.querySelector("section." + sectionClass);
+			if (!section) return;
+			const container = section.querySelector(".ranking-table");
+			if (!container) return;
+			const header = container.querySelector(".ranking-row.ranking-header");
+			container.querySelectorAll(".ranking-row:not(.ranking-header)").forEach(r => r.remove());
+			let last = header;
+			rows.slice(0, 10).forEach((row, i) => {
+				const div = document.createElement("div");
+				div.className = "ranking-row" + (i === 0 ? " ranking-highlight" : "");
+				div.innerHTML = `<span class="col-pos">${i + 1}º</span><span class="col-name">${escapeHtml(row.name)}</span><span class="col-hours">${escapeHtml(row.hours)}</span><span class="col-bugs">${escapeHtml(row.bugs)}</span>`;
+				last.after(div);
+				last = div;
+			});
+		}
+
+		function escapeHtml(s) {
+			const div = document.createElement("div");
+			div.textContent = s;
+			return div.innerHTML;
+		}
+
+		async function loadAndFillPresentation() {
+			try {
+				// WiQL usa [Microsoft.VSTS.Scheduling.TargetDate]; se não existir no projeto, pode trocar por [System.TargetDate] ou nome custom
+				const targetDateRef = "Microsoft.VSTS.Scheduling.TargetDate";
+
+				// ---------- SLIDE 2: PROJETOS ----------
+				// "Em janeiro" = Changed Date no mês (<= 31/01 para bater com suas queries)
+				const changedJanFilter = " [System.ChangedDate] >= '" + JAN_START + "' AND [System.ChangedDate] <= '" + JAN_END + "'";
+				const janFilter = " [System.CreatedDate] >= '" + JAN_START + "' AND [System.CreatedDate] < '" + JAN_END_EXCLUSIVE + "'";
+
+				const wiqlProjetosIniciados = "SELECT [System.Id] FROM WorkItems WHERE [System.WorkItemType] = 'Feature' AND" + janFilter;
+				// Finalizados em janeiro = Feature, State Closed, Changed Date em jan (sua query: 32)
+				const wiqlProjetosFinalizados = "SELECT [System.Id] FROM WorkItems WHERE [System.WorkItemType] = 'Feature' AND [System.State] = 'Closed' AND" + changedJanFilter;
+				// Encerrados no prazo = fechadas em jan (Changed Date) e Changed Date <= Target Date
+				const wiqlEncerradosPrazo = "SELECT [System.Id] FROM WorkItems WHERE [System.WorkItemType] = 'Feature' AND [System.State] = 'Closed' AND [System.ChangedDate] <= [" + targetDateRef + "] AND" + changedJanFilter;
+				const wiqlEstouradosAberto = "SELECT [System.Id] FROM WorkItems WHERE [System.WorkItemType] = 'Feature' AND [System.State] <> 'Closed' AND [Custom.Statushoras] = 'projeto estourado'";
+
+				const defaultResult = () => ({ total: 0, workItems: [] });
+				const settled2 = await Promise.allSettled([
+					runWiql(wiqlProjetosIniciados, 10000),
+					runWiql(wiqlProjetosFinalizados, 10000),
+					runWiql(wiqlEncerradosPrazo, 10000),
+					runWiql(wiqlEstouradosAberto, 10000)
+				]);
+				const rIniciados = settled2[0].status === "fulfilled" ? settled2[0].value : defaultResult();
+				const rFinalizados = settled2[1].status === "fulfilled" ? settled2[1].value : defaultResult();
+				const rEncerradosPrazo = settled2[2].status === "fulfilled" ? settled2[2].value : defaultResult();
+				const rEstouradosAberto = settled2[3].status === "fulfilled" ? settled2[3].value : defaultResult();
+				settled2.forEach((s, i) => { if (s.status === "rejected") console.warn("Slide 2 query " + i + " falhou:", s.reason); });
+
+				setCardByDataAttr("slide-projetos", "projetos-iniciados", rIniciados.total);
+				setCardByDataAttr("slide-projetos", "projetos-finalizados", rFinalizados.total);
+				setCardByDataAttr("slide-projetos", "encerrados-prazo", rEncerradosPrazo.total);
+				setCardByDataAttr("slide-projetos", "estourados-aberto", rEstouradosAberto.total);
+
+				// Valores fixos: Total projetos abertos (147), Atrasados (71), réguas 52% e 80%
+				setBulletPercent("slide-projetos", 0, 52, "Fechadas no prazo (jan) / Total fechadas (jan). Meta 80%");
+				setBulletPercent("slide-projetos", 1, 80, "Fechadas não estouradas (jan) / Total fechadas (jan). Meta 90%");
+
+				// ---------- SLIDE 3: BUGS E TASKS (Changed Date em jan, <= 31/01 = 57 bugs, 417 tasks, 169 fechadas) ----------
+				const changedJanFilterTasks = " [System.ChangedDate] >= '" + JAN_START + "' AND [System.ChangedDate] <= '" + JAN_END + "'";
+				const wiqlBugsJan = "SELECT [System.Id] FROM WorkItems WHERE [System.WorkItemType] = 'Bug' AND" + changedJanFilterTasks;
+				const wiqlTasksFechadasJan = "SELECT [System.Id] FROM WorkItems WHERE [System.WorkItemType] = 'Task' AND [System.State] = 'Closed' AND" + changedJanFilterTasks;
+				const wiqlTasksJan = "SELECT [System.Id] FROM WorkItems WHERE [System.WorkItemType] = 'Task' AND" + changedJanFilterTasks;
+
+				const settled3 = await Promise.allSettled([
+					runWiql(wiqlBugsJan, 10000),
+					runWiql(wiqlTasksFechadasJan, 10000),
+					runWiql(wiqlTasksJan, 10000)
+				]);
+				const rBugsJan = settled3[0].status === "fulfilled" ? settled3[0].value : { total: 0, workItems: [] };
+				const rTasksFechadasJan = settled3[1].status === "fulfilled" ? settled3[1].value : { total: 0, workItems: [] };
+				const rTasksJan = settled3[2].status === "fulfilled" ? settled3[2].value : { total: 0, workItems: [] };
+				settled3.forEach((s, i) => { if (s.status === "rejected") console.warn("Slide 3 query " + i + " falhou:", s.reason); });
+
+				const tasksFechadas = rTasksFechadasJan.total;
+				const tasksTotal = rTasksJan.total;
+				const taxaConclusao = tasksTotal > 0 ? Math.round((tasksFechadas / tasksTotal) * 1000) / 10 : 0;
+
+				setCardByDataAttr("slide-bugs", "bugs-jan", rBugsJan.total);
+				setCardByDataAttr("slide-bugs", "tasks-fechadas-jan", tasksFechadas);
+				setCardByDataAttr("slide-bugs", "tasks-jan", tasksTotal);
+				setCardByDataAttr("slide-bugs", "taxa-conclusao", taxaConclusao + "%");
+
+				let motivoItems = [];
+				try {
+					if (rBugsJan.workItems && rBugsJan.workItems.length > 0) {
+						const bugsDetails = await getWorkItemDetailsBatch(rBugsJan.workItems.map(w => w.id));
+						const byMotivo = {};
+						bugsDetails.forEach(wi => {
+							const fields = wi.fields || {};
+							const motivo = getField(fields, F.BugMotivoDoErro, "Custom.BugMotivoDoErro", "BugMotivoDoErro") || "—";
+							byMotivo[motivo] = (byMotivo[motivo] || 0) + 1;
+						});
+						motivoItems = Object.entries(byMotivo).map(([name, value]) => ({ name, value })).sort((a, b) => b.value - a.value);
+					}
+				} catch (e) { console.warn("Ranking motivo bug:", e); }
+				setRankingListBySelector(".slide-bugs .ranking-motivo", motivoItems.length ? motivoItems : [{ name: "—", value: "—" }]);
+
+				// Slide 4: ranking fixo (valores definidos)
+
+			} catch (err) {
+				console.error("Erro ao buscar Azure DevOps:", err);
+				document.querySelectorAll(".card-value[data-card]").forEach(el => { if (el.textContent === "NN" || el.textContent === "—%") el.textContent = "—"; });
+			}
+		}
+
+		loadAndFillPresentation();
+	</script>
+	  
+</body>
 </html>
